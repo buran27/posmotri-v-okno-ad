@@ -173,7 +173,7 @@ ol {
 .content__details {
   display: flex;
   flex-direction: column;
-  gap: 26px;
+  gap: 32px;
   flex-grow: 1;
   min-inline-size: 0;
 }
